@@ -26,7 +26,7 @@ class Solution {
 
         return count;
 
-        // Question	                         Formula
+        //    Question	                         Formula
         // Count odd numbers	       (high + 1) / 2 - low / 2
         // Count even numbers	       high / 2 - (low - 1) / 2
         
