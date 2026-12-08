@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/0067-add-binary) |
 | [0204-count-primes](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/0204-count-primes) |
+| [0258-add-digits](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/0258-add-digits) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0043-multiply-strings](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/0067-add-binary) |
+| [0258-add-digits](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/0258-add-digits) |
 ## Two Pointers
 |  |
 | ------- |
@@ -68,5 +70,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/0204-count-primes) |
+| [0258-add-digits](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/0258-add-digits) |
 | [2413-smallest-even-multiple](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2413-smallest-even-multiple) |
 <!---LeetCode Topics End-->
