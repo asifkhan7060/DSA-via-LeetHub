@@ -1,6 +1,8 @@
 class Solution {
     public int smallestNumber(int n, int t) { //23
 
+        // Solved by own - one mistake (added while(true) via gpt help)
+
         while (true) {
             int result = 1;
             int i = n;
