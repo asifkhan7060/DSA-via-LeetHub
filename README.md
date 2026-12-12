@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [2169-count-operations-to-obtain-zero](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2169-count-operations-to-obtain-zero) |
 | [2235-add-two-integers](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2413-smallest-even-multiple) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2520-count-the-digits-that-divide-a-number) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/0258-add-digits) |
+| [2169-count-operations-to-obtain-zero](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2169-count-operations-to-obtain-zero) |
 ## Two Pointers
 |  |
 | ------- |
