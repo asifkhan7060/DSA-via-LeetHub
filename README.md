@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2652-sum-multiples](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2652-sum-multiples) |
 | [2769-find-the-maximum-achievable-number](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2769-find-the-maximum-achievable-number) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2894-divisible-and-non-divisible-sums-difference) |
+| [3099-harshad-number](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/3099-harshad-number) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3516-find-closest-person](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/3516-find-closest-person) |
 | [3945-digit-frequency-score](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/3945-digit-frequency-score) |
