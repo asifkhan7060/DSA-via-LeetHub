@@ -1,7 +1,7 @@
 class Solution {
     public boolean isPowerOfThree(int n) {
         
-        // same as power of 2 way
+        // same as power of 2 way.
 
         if(n<=0){
             return false;
