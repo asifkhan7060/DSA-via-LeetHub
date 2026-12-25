@@ -1,6 +1,8 @@
 class Solution {
     public boolean isUgly(int n) { //60 = 2*2*3*5 
 
+        // Solved by GPT
+
         if(n<=0){ // 60>0
             return false;
         }
