@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1837-sum-of-digits-in-base-k](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1837-sum-of-digits-in-base-k) |
 | [2119-a-number-after-a-double-reversal](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2119-a-number-after-a-double-reversal) |
 | [2169-count-operations-to-obtain-zero](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2169-count-operations-to-obtain-zero) |
+| [2180-count-integers-with-even-digit-sum](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2235-add-two-integers](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2413-smallest-even-multiple) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2520-count-the-digits-that-divide-a-number) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/0258-add-digits) |
 | [1518-water-bottles](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1518-water-bottles) |
 | [2169-count-operations-to-obtain-zero](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2169-count-operations-to-obtain-zero) |
+| [2180-count-integers-with-even-digit-sum](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2180-count-integers-with-even-digit-sum) |
 | [3100-water-bottles-ii](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/3100-water-bottles-ii) |
 ## Two Pointers
 |  |
