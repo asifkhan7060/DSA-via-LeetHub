@@ -13,6 +13,10 @@ class Solution {
             return n;
         }
 
+        if (n == 2) {
+            return 1;
+        }
+
         for (int i = 2; i <= n; i++) { // 4
             sum = first + second;
             first = second;
