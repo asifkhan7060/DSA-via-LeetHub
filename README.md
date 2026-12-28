@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/0342-power-of-four) |
 | [0507-perfect-number](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1137-n-th-tribonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1518-water-bottles](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1518-water-bottles) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1137-n-th-tribonacci-number) |
 ## Recursion
 |  |
 | ------- |
@@ -113,4 +115,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1137-n-th-tribonacci-number) |
 <!---LeetCode Topics End-->
