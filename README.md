@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2525-categorize-box-according-to-criteria](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2525-categorize-box-according-to-criteria) |
 | [2544-alternating-digit-sum](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2544-alternating-digit-sum) |
 | [2652-sum-multiples](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2652-sum-multiples) |
+| [2739-total-distance-traveled](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2739-total-distance-traveled) |
 | [2769-find-the-maximum-achievable-number](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2769-find-the-maximum-achievable-number) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3099-harshad-number](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/3099-harshad-number) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1518-water-bottles](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1518-water-bottles) |
 | [2169-count-operations-to-obtain-zero](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2169-count-operations-to-obtain-zero) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2180-count-integers-with-even-digit-sum) |
+| [2739-total-distance-traveled](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2739-total-distance-traveled) |
 | [3100-water-bottles-ii](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/3100-water-bottles-ii) |
 ## Two Pointers
 |  |
