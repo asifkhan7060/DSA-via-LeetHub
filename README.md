@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1837-sum-of-digits-in-base-k](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1837-sum-of-digits-in-base-k) |
+| [1952-three-divisors](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1952-three-divisors) |
 | [2119-a-number-after-a-double-reversal](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2119-a-number-after-a-double-reversal) |
 | [2169-count-operations-to-obtain-zero](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2169-count-operations-to-obtain-zero) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2180-count-integers-with-even-digit-sum) |
@@ -94,12 +95,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/0204-count-primes) |
+| [1952-three-divisors](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1952-three-divisors) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
 ## Number Theory
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/0258-add-digits) |
+| [1952-three-divisors](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1952-three-divisors) |
 | [2413-smallest-even-multiple](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2413-smallest-even-multiple) |
 ## Dynamic Programming
 |  |
@@ -118,4 +121,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0509-fibonacci-number](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1137-n-th-tribonacci-number) |
+## Prime Factorization
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1952-three-divisors) |
+## Sieve Theory
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1952-three-divisors) |
 <!---LeetCode Topics End-->
