@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1518-water-bottles](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1518-water-bottles) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [1688-count-of-matches-in-tournament](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1688-count-of-matches-in-tournament) |
 | [1837-sum-of-digits-in-base-k](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1837-sum-of-digits-in-base-k) |
 | [1952-three-divisors](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1952-three-divisors) |
 | [2119-a-number-after-a-double-reversal](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2119-a-number-after-a-double-reversal) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/0258-add-digits) |
 | [1518-water-bottles](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1518-water-bottles) |
+| [1688-count-of-matches-in-tournament](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1688-count-of-matches-in-tournament) |
 | [2169-count-operations-to-obtain-zero](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2169-count-operations-to-obtain-zero) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2739-total-distance-traveled](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/2739-total-distance-traveled) |
