@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/0067-add-binary) |
+| [0191-number-of-1-bits](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/0342-power-of-four) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -134,4 +135,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1952-three-divisors](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/1952-three-divisors) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/asifkhan7060/DSA---Direct-connection-with-Leetcode/tree/master/0191-number-of-1-bits) |
 <!---LeetCode Topics End-->
