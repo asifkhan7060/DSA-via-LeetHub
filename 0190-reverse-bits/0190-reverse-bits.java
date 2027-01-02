@@ -1,8 +1,22 @@
 class Solution {
     public int reverseBits(int n) {
 
-        // Almost Solved by Own with some help
+        // Solved via help (Recommended)
+        
+        int result = 0;
+        int position = 31;
 
+        while(n>0){
+            result += (n % 2) * Math.pow(2, position);
+            position--;
+            n = n / 2;
+        }
+
+        return result;
+
+        // Code via CF - Almost Solved by Own with some help 
+
+        /*
         List<Integer> list = new ArrayList<>();
 
         if (n % 2 != 0) {
@@ -38,6 +52,6 @@ class Solution {
         }
 
         return result;
-        
+        */
     }
 }
